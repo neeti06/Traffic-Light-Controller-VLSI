@@ -1,4 +1,37 @@
+# 🚦 Traffic Light Controller (Verilog RTL)
 
+## 📌 Project Overview
+This project implements a **Traffic Light Controller** for a **two‑road intersection** using **Verilog HDL**.  
+The design is based on a **Finite State Machine (FSM)** approach and is verified using a **SystemVerilog testbench**.
+
+The project is intended as a **VLSI / RTL mini‑project** and is fully compatible with **Xilinx Vivado**.
+
+---
+
+## 🎯 Features
+- FSM‑based traffic control logic
+- Pure **Verilog RTL design**
+- **SystemVerilog testbench**
+- Synchronous reset
+- Simple and beginner‑friendly
+- Simulation verified in Vivado
+
+---
+
+## 🧠 FSM Description
+
+The controller has **4 states**:
+
+| State | Road‑1 | Road‑2 |
+|------|-------|-------|
+| S0 | Green | Red |
+| S1 | Yellow | Red |
+| S2 | Red | Green |
+| S3 | Red | Yellow |
+
+The states change sequentially on each rising edge of the clock.
+
+---
 ---
 
 ## 🧩 Module Interface
